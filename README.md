@@ -1,6 +1,6 @@
 # FitLife – Mi entrenador personal
 
-**Instala FitLife desde este enlace:** https://cazadoriq39-jpg.github.io/fitlife-pwa/
+**Instala FitLife desde este enlace:** https://cazadoriq39-jpg.github.io/fitlife/
 
 Rutinas en español, cronómetro HIIT, registro de agua, calendario y seguimiento de progreso. Los datos se guardan en cada dispositivo y las funciones principales trabajan sin conexión tras la primera visita.
 
